@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nav_bar</title>
+    <link rel="stylesheet" href="nav_bar.css">
+</head>
+
+<body>
+    <header>
+        <img src="devia.jpg" alt="picture de devia">
+        <nav class="nav1">
+            <a href="">Accueil</a>
+            <a href="">Services</a>
+            <a href="">Contact</a>
+            <a href="" class="connexion">Connexion</a>
+        </nav>
+        <span class="btn_nav_bar" onclick="activeToi()">☰</span>
+        <nav class="nav_bar " id="nav_bar">
+            <ul>
+                <li><a href=" ">Accueil</a></li>
+                <hr class="ligne ">
+                <li><a href=" ">Services</a></li>
+                <hr class="ligne ">
+                <li><a href=" ">Contact</a></li>
+                <hr class="ligne ">
+                <li><a href=" ">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        function activeToi() {
+            document.getElementById("nav_bar").classList.toggle("active");
+        }
+    </script>
+</body>
+
+</html>
+
+</html>
